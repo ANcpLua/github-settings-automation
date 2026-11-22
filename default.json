@@ -15,8 +15,6 @@
   "platformAutomerge": true,
   "prHourlyLimit": 2,
   "prConcurrentLimit": 5,
-  "minimumReleaseAge": "3 days",
-  "internalChecksFilter": "strict",
   "customManagers": [
     {
       "customType": "regex",
@@ -103,17 +101,6 @@
       "groupName": "ancplua-sdk",
       "automerge": true,
       "automergeType": "pr"
-    },
-    {
-      "description": "First-party (ANcpLua.* + Qyl.*) — exempt from the release-age cooldown; we publish these and want fleet propagation to be immediate, not delayed 3 days",
-      "matchDatasources": [
-        "nuget"
-      ],
-      "matchPackageNames": [
-        "/^ANcpLua\\./",
-        "/^Qyl\\./"
-      ],
-      "minimumReleaseAge": "0"
     },
     {
       "description": "Roslyn analyzers + reference assemblies",
