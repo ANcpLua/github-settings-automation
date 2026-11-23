@@ -199,6 +199,25 @@
       ]
     },
     {
+      "description": ".NET 11 move: ANcpLua.NET.Sdk 4 requires .NET SDK 11.0.100 (its analyzers need the Roslyn 5.12 compiler), so both majors arrive in one PR. Fix the build on that branch: see the 'Moving to 4.0' section of the ANcpLua.NET.Sdk README",
+      "matchPackageNames": [
+        "dotnet-sdk",
+        "/^ANcpLua\\.NET\\.Sdk/"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "dotnet-11",
+      "automerge": false,
+      "labels": [
+        "dependencies",
+        "major"
+      ],
+      "prBodyNotes": [
+        "ANcpLua.NET.Sdk 4 needs .NET SDK 11.0.100+, so this PR moves both. Expected follow-up on this branch: TargetFramework net10.0 to net11.0, then the new SDK 11 analyzer findings. Steps: https://github.com/ANcpLua/ANcpLua.NET.Sdk#moving-to-40"
+      ]
+    },
+    {
       "description": "Microsoft Agent Framework — dynamic family rule, stable/RC versions only",
       "matchDatasources": [
         "nuget"
